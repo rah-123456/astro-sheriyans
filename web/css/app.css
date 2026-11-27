@@ -1,0 +1,366 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html, body{
+height: 100%;
+width: 100%;
+}
+
+summary {
+  list-style: none;
+  cursor: pointer; /* Keeps the hand icon on hover */
+}
+
+/* Required for Safari */
+summary::-webkit-details-marker {
+  display: none;
+}
+section{
+    display: flex;
+    
+    justify-content: space-between;
+    margin-top: 60px;
+    margin-left: 5%;
+    margin-right: 5%;
+    
+}
+.main-image {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 650px;
+}
+
+.main-image img {
+    width: 100%;
+    height: 670px;
+    object-fit: contain;
+}
+
+.main-image-lower-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.feature i {
+    font-size: 20px;
+    color: #81786F;
+}
+
+.feature span {
+    font-family: Inter, sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+.side-image {
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Inter, sans-serif;
+    gap: 16px;
+}
+
+.side-image h2 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0;
+}
+.size-options {
+    display: flex;
+    gap: 10px;
+}
+
+.size-options button {
+    width: 46px;
+    height: 46px;
+    border: 1px solid #e8e0d7;
+    border-radius: 14px;
+    background-color: #f0eae2;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.size-options .selected {
+    background-color: #ed5900;
+    color: white;
+    border-color: #ed5900;
+}
+
+.size-options button:hover {
+    background-color: #ed5900;
+    color: white;
+}
+.side-image details {
+    width: 100%;
+    padding: 8px 0 18px;
+    border-bottom: 1px solid #ded7cf;
+}
+
+.side-image summary {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    list-style: none;
+    cursor: pointer;
+}
+
+.side-image summary::-webkit-details-marker {
+    display: none;
+}
+
+.side-image summary span {
+    color: #ed5900;
+}
+
+.side-image details p {
+    font-size: 12px;
+    line-height: 1.6;
+}
+.color-options {
+    display: grid;
+    grid-template-columns: repeat(2, 90px);
+    column-gap: 15px;
+    row-gap: 20px;
+}
+
+.color-option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.color-option img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    background-color: #e8e2dc;
+    border-radius: 16px;
+    border: 1px solid transparent;
+    cursor: pointer;
+}
+
+.color-option img.active,
+.color-option img:hover {
+    border-color: #ed5900;
+}
+
+.color-option span {
+    font-size: 11px;
+    font-weight: 500;
+}
+.action-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+    margin-top: 18px;
+}
+
+.wishlist {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    height: 42px;
+    background-color: transparent;
+    border: 1px solid #ded7cf;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.wishlist i {
+    font-size: 20px;
+}
+
+.add-to-bag {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    height: 55px;
+    background-color: #ed5900;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.add-to-bag i {
+    font-size: 22px;
+}
+
+.add-to-bag:hover {
+    background-color: #cf4e00;
+}
+/* Description section */
+
+.description-section {
+    width: 250px;
+    font-family: Inter, sans-serif;
+    color: #141414;
+}
+
+/* NEW label */
+
+.description-section .new {
+    font-size: 15px;
+    font-weight: 500;
+    color: #F05A00;
+    text-transform: uppercase;
+    margin: 0 0 14px 0;
+}
+
+/* Main product heading */
+
+.description-section h1 {
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 1.04;
+    letter-spacing: -2px;
+    margin: 0;
+    white-space: nowrap;
+}
+
+/* Orange Roman numeral */
+
+.description-section h1 span {
+    color: #F05A00;
+}
+
+/* Product price */
+
+.description-section .price {
+    width: 205px;
+    font-size: 30px;
+    font-weight: 600;
+    margin: 18px 0 0 0;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #DED7CF;
+}
+
+/* Description heading */
+
+.description-section .description-title {
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin: 24px 0 10px 0;
+}
+
+/* Description paragraph */
+
+.description-section .description-text {
+    width: 205px;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.7;
+    color: #444444;
+    margin: 0 0 10px 0;
+}
+
+/* Details container */
+
+.description-section details {
+    width: 205px;
+    padding: 18px 0;
+    border-bottom: 1px solid #DED7CF;
+}
+
+/* Summary heading */
+
+.description-section summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+    list-style: none;
+    cursor: pointer;
+}
+
+/* Remove default details arrow */
+
+.description-section summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Details paragraph */
+
+.description-section details p {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.7;
+    color: #444444;
+    margin: 10px 0 0 0;
+}
+
+/* Read More section */
+
+.description-section .read-more {
+    padding-top: 5px;
+    padding-bottom: 20px;
+}
+
+.description-section .read-more summary {
+    justify-content: flex-start;
+    gap: 10px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* Remix Icons */
+
+.description-section summary i {
+    font-size: 18px;
+    transition: transform 0.3s ease;
+}
+
+.description-section .read-more summary i {
+    color: #F05A00;
+    font-size: 16px;
+}
+
+/* Rotate arrow when details opens */
+
+.description-section details[open] summary i {
+    transform: rotate(180deg);
+}
+
+.description-section .read-more[open] summary i {
+    transform: rotate(90deg);
+}
+
+/* Remove the last border */
+
+.description-section details:last-child {
+    border-bottom: none;
+}
